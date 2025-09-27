@@ -135,6 +135,7 @@ public class UserServiceImpl implements IUserService {
     }
 
     private User toEntity(CreateUserRequestDTO request, String userId) {
+        log.info("UserId {}", userId);
         return User.builder()
                 .userId(userId)
                 .email(request.getEmail())

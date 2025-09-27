@@ -13,6 +13,5 @@ public interface IUserService {
     UserResponseDTO getUserById(Long id);
     UserResponseDTO updateUser(Long id, CreateUserRequestDTO dto);
     void deleteUser(Long id);
-
     TokenExchangeResponse login(LoginRequestDto dto);
 }

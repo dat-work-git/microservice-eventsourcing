@@ -27,7 +27,8 @@ public class JwtHeaderFilter  extends AbstractGatewayFilterFactory<JwtHeaderFilt
                             .header("X-User-Id",userId)
                             .header("X-Username",userName).build();
 
-                    ServerWebExchange mutatedExchange = exchange.mutate().request(mutatedRequest).build();
+                    ServerWebExchange mutatedExchange = exchange.mutate()
+                            .request(mutatedRequest).build();
                     return chain.filter(mutatedExchange);
                 }
                 return chain.filter(exchange);

@@ -25,7 +25,7 @@ spring:
 
 idp:
   url: http://localhost:8180
-  client-id: ltfullstack_app
-  client-secret: iwz9xprfV78ltEcWBDqH8pn5VMTx1EtF
-  realm: ltfullstack
+  client-id: tdat2311
+  client-secret: iGPjHYXHwGsvOdOS4mq3YxmLeJDrKPib
+  realm: master
 
